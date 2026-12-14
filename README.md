@@ -1,12 +1,12 @@
 # splits-diversifier
 
-[Docs](https://splits.org/protocol/docs/templates/diversifier)
+[Docs](https://github.com/0xSplits/protocol/blob/main/docs/diversifier.md)
 
 ## What
 
 Diversifier is a Splits' template to diversify onchain revenue
 
-![](https://splits.org/protocol/docs/_next/image?url=%2Fprotocol%2Fdocs%2F_next%2Fstatic%2Fmedia%2Fdiversifier_diagram.9dfbf3b2.png&w=3840&q=75)
+![Diversifier diagram](assets/diversifier_diagram.png)
 
 ## Why
 
